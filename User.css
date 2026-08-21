@@ -1,0 +1,16 @@
+.user-page{
+    font-family: Arial, sans-serif;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-image: linear-gradient(to top, #fff1eb 0%, #ace0f9 100%);
+  text-align: center;
+}
+h2 {
+  color: #333333;
+  margin-bottom: 20px;
+}
+h3 {
+  color: #333333;
+  margin-bottom: 20px;
+}
